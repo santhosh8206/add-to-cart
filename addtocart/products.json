@@ -1,0 +1,94 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Classic Cotton T-Shirt",
+      "description": "Soft and breathable cotton T-shirt for everyday wear.",
+      "price": 10,
+      "image": "https://m.media-amazon.com/images/I/61mAGrhgaiL._SY741_.jpg",
+      "category": "Clothing",
+      "rating": 4.5,
+      "stock": 50
+    },
+    {
+      "id": 2,
+      "name": "Denim Jeans",
+      "description": "Slim-fit blue jeans made with durable denim fabric.",
+      "price": 20,
+      "image": "https://m.media-amazon.com/images/I/81q5k6Wg8zL._SY741_.jpg",
+      "category": "Clothing",
+      "rating": 4.3,
+      "stock": 35
+    },
+    {
+      "id": 3,
+      "name": "Running Shoes",
+      "description": "Lightweight running shoes with cushioned sole for comfort.",
+      "price": 15,
+      "image": "https://m.media-amazon.com/images/I/71V1jHiG5dL._SY500_.jpg",
+      "category": "Footwear",
+      "rating": 4.6,
+      "stock": 40
+    },
+    {
+      "id": 4,
+      "name": "Leather Wallet",
+      "description": "Genuine leather wallet with multiple card slots.",
+      "price": 25,
+      "image": "https://m.media-amazon.com/images/I/71f1xX4g8QL._SY500_.jpg",
+      "category": "Accessories",
+      "rating": 4.7,
+      "stock": 25
+    },
+    {
+      "id": 5,
+      "name": "Smart Watch",
+      "description": "Fitness tracking smartwatch with heart rate monitor.",
+      "price": 30,
+      "image": "https://m.media-amazon.com/images/I/61KJpZyP2UL._SY679_.jpg",
+      "category": "Electronics",
+      "rating": 4.8,
+      "stock": 20
+    },
+    {
+      "id": 6,
+      "name": "Bluetooth Earbuds",
+      "description": "Wireless earbuds with noise cancellation and charging case.",
+      "price": 12,
+      "image": "https://m.media-amazon.com/images/I/71sL3lNJW9L._SY500_.jpg",
+      "category": "Electronics",
+      "rating": 4.4,
+      "stock": 45
+    },
+    {
+      "id": 7,
+      "name": "Hoodie Sweatshirt",
+      "description": "Warm and stylish hoodie for casual wear.",
+      "price": 18,
+      "image": "https://m.media-amazon.com/images/I/61Pj9Fw7jKL._SY741_.jpg",
+      "category": "Clothing",
+      "rating": 4.6,
+      "stock": 30
+    },
+    {
+      "id": 8,
+      "name": "Wireless Keyboard",
+      "description": "Ergonomic wireless keyboard with long battery life.",
+      "price": 22,
+      "image": "https://m.media-amazon.com/images/I/61N6ZxX6y1L._SX679_.jpg",
+      "category": "Electronics",
+      "rating": 4.5,
+      "stock": 15
+    },
+    {
+      "id": 9,
+      "name": "Sunglasses",
+      "description": "UV-protected stylish sunglasses for men and women.",
+      "price": 9,
+      "image": "https://m.media-amazon.com/images/I/61wzU4p9eDL._SX679_.jpg",
+      "category": "Accessories",
+      "rating": 4.2,
+      "stock": 60
+    }
+  ]
+}
